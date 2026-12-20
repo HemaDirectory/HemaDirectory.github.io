@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ibrahim Mohamed — Backend & Security</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <div class="top-bar">
+      <p class="prompt">ibrahim@archlinux:~$ whoami</p>
+      <button id="lang-toggle" class="lang-btn" type="button">العربية</button>
+    </div>
+
+    <header>
+      <h1 data-i18n="name">Ibrahim Mohamed</h1>
+      <p class="subtitle" data-i18n="subtitle">
+        Backend Developer • Application Security • Low-Level Programming (C/Linux) • FOSS
+      </p>
+      <nav class="links">
+        <a href="https://github.com/YOUR_USERNAME" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/YOUR_HANDLE" target="_blank">LinkedIn</a>
+        <a href="mailto:YOUR_EMAIL" data-i18n="email">Email</a>
+      </nav>
+    </header>
+
+    <section>
+      <h2 dir="ltr">$ cat stack.txt</h2>
+      <p>
+        <strong data-i18n="stack_lang_label">Languages:</strong>
+        <span data-i18n="stack_lang_val">C, Python, JavaScript, Bash</span><br />
+        <strong data-i18n="stack_be_label">Backend & Web:</strong>
+        <span data-i18n="stack_be_val">Node.js, HTML5, CSS3</span><br />
+        <strong data-i18n="stack_env_label">Environment:</strong>
+        <span data-i18n="stack_env_val">Arch Linux, CLI Tooling, Git, Cross-Platform OS</span>
+      </p>
+    </section>
+
+    <section>
+      <h2 dir="ltr">$ ls -la projects/</h2>
+      <div class="grid">
+        <article class="card">
+          <h3 dir="ltr">hardened-auth-gateway</h3>
+          <p data-i18n="proj1_desc">
+            Secure authentication API with RBAC, rate limiting, refresh token rotation, and audit logging.
+          </p>
+          <a href="https://github.com/YOUR_USERNAME/hardened-auth-gateway" target="_blank" data-i18n="view_repo">View Repo →</a>
+        </article>
+        <article class="card">
+          <h3 dir="ltr">arch-sec-audit</h3>
+          <p data-i18n="proj2_desc">
+            Bash CLI auditing tool for Arch Linux checking SSH configs, permissions, and system services.
+          </p>
+          <a href="https://github.com/YOUR_USERNAME/arch-sec-audit" target="_blank" data-i18n="view_repo">View Repo →</a>
+        </article>
+        <article class="card">
+          <h3 dir="ltr">mini-http-guard</h3>
+          <p data-i18n="proj3_desc">
+            Lightweight HTTP parser/server in C focused on memory safety and preventing path traversal.
+          </p>
+          <a href="https://github.com/YOUR_USERNAME/mini-http-guard" target="_blank" data-i18n="view_repo">View Repo →</a>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <p data-i18n="footer">Built with plain HTML/CSS/JS • Hosted on GitHub Pages</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
